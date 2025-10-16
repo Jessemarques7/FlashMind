@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 8%;
+    --foreground: 45 100% 95%;
+
+    --card: 240 8% 12%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 240 10% 10%;
+    --popover-foreground: 45 100% 95%;
+
+    --primary: 243 75% 59%;
+    --primary-foreground: 45 100% 95%;
+    --primary-glow: 258 90% 66%;
+
+    --secondary: 258 80% 65%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 240 5% 20%;
+    --muted-foreground: 240 5% 64%;
+
+    --accent: 45 93% 76%;
+    --accent-foreground: 240 10% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 45 100% 95%;
+
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+
+    --border: 240 6% 18%;
+    --input: 240 6% 18%;
+    --ring: 243 75% 59%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(243 75% 59%),
+      hsl(258 90% 66%)
+    );
+    --gradient-card: linear-gradient(145deg, hsl(240 8% 12%), hsl(240 10% 10%));
+    --shadow-glow: 0 0 40px hsl(243 75% 59% / 0.3);
+    --shadow-card: 0 10px 30px -10px hsl(240 10% 3% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  .glass {
+    @apply bg-card/50 backdrop-blur-xl border border-border/50;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-primary-glow bg-clip-text text-transparent;
+  }
+}
